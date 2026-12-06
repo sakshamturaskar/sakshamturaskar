@@ -1,5 +1,10 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on Python Projects & Web Development
+🌟 I’m looking to collaborate on Open Source Projects
+💛 I’m looking for help with Data Structures & Algorithms
+🌱 I’m currently learning Python, DSA & Data Analytics
+💬 Ask me about Python, C, C++, HTML, CSS & SQL
+⚡️ Fun fact: I’m a BCA student who loves coding and exploring new technologies!
 
 
 ## 🌐 Socials:
